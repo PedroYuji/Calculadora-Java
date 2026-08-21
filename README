@@ -10,18 +10,20 @@ Uma calculadora de terminal desenvolvida em Java para praticar fundamentos da li
 
 No diretório do projeto, execute:
 
-    javac Calculadora.java
-    java Calculadora
+```powershell
+javac Calculadora.java
+java Calculadora
+```
 
 ## Operações disponíveis
 
 A calculadora possui suporte para:
 
-- `+` — Adição;
-- `-` — Subtração;
-- `*` — Multiplicação;
-- `/` — Divisão;
-- `%` — Resto da divisão.
+- `+` — Adição
+- `-` — Subtração
+- `*` — Multiplicação
+- `/` — Divisão
+- `%` — Resto da divisão
 
 ## Recursos
 
@@ -47,6 +49,6 @@ A calculadora possui suporte para:
 
 ## Tecnologias
 
-- Java;
-- JDK;
-- Git/GitHub.
+- Java
+- JDK
+- Git/GitHub
